@@ -216,6 +216,8 @@ CONTENT = {
   "legrain": ("Moderator &amp; Session Organizer", "Olivier Legrain Conference · 2018",
               "Organized and moderated the NLP and Chatbots round table with M. Baroni, F. Yvon, F. Béchet and others, plus an Industrial Challenges session."),
   "teaching": [
+    ("psb.png", "Lecturer · Agentic for Business", "Paris School of Business · November 2026",
+     "One-week intensive course for first-year Master's students with a business background, from raw data to an AI agent.</p><p>Topics covered: exploring, cleaning and visualizing hotel booking data; machine learning to predict cancellations, choosing metrics and thresholds based on the cost of errors, and customer segmentation; generative AI and agents, from calling an LLM through an API to building an agent with tools, guardrails and human approval."),
     ("sup-de-vinci.png", "NLP &amp; AI Instructor", "Sup de Vinci, Paris · 2024",
      "Designed and taught a 35-hour NLP and Generative AI course for Master 2 Data Science students.</p><p>Topics covered: transformers, LLMs, embeddings, prompt engineering, RAG and conversational AI, with hands-on case studies such as Amazon review analysis and a RAG-based Q&amp;A system."),
     ("openclassrooms.png", "Data Science Mentor", "OpenClassrooms · 2022 – 2024",
@@ -289,6 +291,8 @@ CONTENT = {
   "legrain": ("Modératrice et organisatrice de sessions", "Conférence Olivier Legrain · 2018",
               "Organisation et modération de la table ronde TAL et chatbots avec M. Baroni, F. Yvon, F. Béchet et d'autres, ainsi que d'une session sur les défis industriels."),
   "teaching": [
+    ("psb.png", "Enseignante · Agentic for Business", "Paris School of Business · novembre 2026",
+     "Cours intensif d'une semaine pour des étudiants de première année de Master au profil business, de la donnée brute à l'agent IA.</p><p>Thèmes abordés : exploration, nettoyage et visualisation de données de réservations hôtelières ; machine learning pour prédire les annulations, choix des métriques et des seuils selon le coût des erreurs, segmentation client ; IA générative et agents, de l'appel à un LLM via une API à la construction d'un agent avec outils, garde-fous et validation humaine."),
     ("sup-de-vinci.png", "Enseignante en TAL et IA", "Sup de Vinci, Paris · 2024",
      "Conception et enseignement d'un cours de 35 heures sur le TAL et l'IA générative pour des étudiants de Master 2 Data Science.</p><p>Thèmes abordés : transformers, LLM, embeddings, prompt engineering, RAG et IA conversationnelle, avec des cas pratiques comme l'analyse d'avis Amazon et un système de questions-réponses basé sur RAG."),
     ("openclassrooms.png", "Mentore Data Science", "OpenClassrooms · 2022 – 2024",
@@ -632,7 +636,7 @@ def render_home(lang):
     {block(5, h["talks"], talks)}
   </div>
   <div class="panel" id="teaching">
-    {block(6, h["teaching"], f'<div class="cards three">{teach}</div>')}
+    {block(6, h["teaching"], f'<div class="cards two">{teach}</div>')}
   </div>
   <div class="panel" id="publications">
     {block(7, h["pubs"], f'<ol class="pubs">{pubs}</ol><p class="pub-note">{c["equal"]}</p><p class="links"><a href="{SCHOLAR}" {EXT}>{c["scholar"]}</a></p>')}
