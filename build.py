@@ -229,7 +229,7 @@ CONTENT = {
   "beyond": ["Background in theater and critical thinking for science communication. Communicating AI well matters as much as building it.",
              "Classical musician, with degrees in Piano Performance and in Harmony, Theory &amp; Composition.",
              "Traveled to 50+ countries, and counting."],
-  "cta_title": "Chat with me", "marquee": "Organizations",
+  "cta_title": "Let's chat", "marquee": "Organizations",
   "nav_posts": "Posts", "posts_intro": "Notes on AI adoption, evaluation and regulation, also shared on LinkedIn.", "posts_via": "posted by", "posts_all": "All posts", "posts_more": "More on LinkedIn",
   "posts_follow": "Follow me on LinkedIn →", "posts_paper": "Read", "home": "Home",
   "cta_chips": ["AI Strategy &amp; Advisory", "Custom AI Systems", "Speaking &amp; Workshops", "AI Training &amp; Enablement"],
