@@ -218,7 +218,7 @@ CONTENT = {
   "teaching": [
     ("psb.png", "Lecturer · Agentic for Business", "Paris School of Business · 2026",
      "One-week intensive course for first-year Master's students with a business background, from raw data to an AI agent.</p><p>Topics covered: exploring, cleaning and visualizing hotel booking data; machine learning to predict cancellations, choosing metrics and thresholds based on the cost of errors, and customer segmentation; generative AI and agents, from calling an LLM through an API to building an agent with tools, guardrails and human approval."),
-    ("sup-de-vinci.png", "NLP &amp; AI Instructor", "Sup de Vinci, Paris · 2024",
+    ("sup-de-vinci.png", "Lecturer · NLP &amp; AI", "Sup de Vinci, Paris · 2024",
      "Designed and taught a 35-hour NLP and Generative AI course for Master 2 Data Science students.</p><p>Topics covered: transformers, LLMs, embeddings, prompt engineering, RAG and conversational AI, with hands-on case studies such as Amazon review analysis and a RAG-based Q&amp;A system."),
     ("openclassrooms.png", "Data Science Mentor", "OpenClassrooms · 2022 – 2024",
      "Mentored professionals through Data Science and Machine Learning certification projects and career transitions into AI/ML."),
@@ -293,7 +293,7 @@ CONTENT = {
   "teaching": [
     ("psb.png", "Enseignante · Agentic for Business", "Paris School of Business · 2026",
      "Cours intensif d'une semaine pour des étudiants de première année de Master au profil business, de la donnée brute à l'agent IA.</p><p>Thèmes abordés : exploration, nettoyage et visualisation de données de réservations hôtelières ; machine learning pour prédire les annulations, choix des métriques et des seuils selon le coût des erreurs, segmentation client ; IA générative et agents, de l'appel à un LLM via une API à la construction d'un agent avec outils, garde-fous et validation humaine."),
-    ("sup-de-vinci.png", "Enseignante en TAL et IA", "Sup de Vinci, Paris · 2024",
+    ("sup-de-vinci.png", "Enseignante · TAL et IA", "Sup de Vinci, Paris · 2024",
      "Conception et enseignement d'un cours de 35 heures sur le TAL et l'IA générative pour des étudiants de Master 2 Data Science.</p><p>Thèmes abordés : transformers, LLM, embeddings, prompt engineering, RAG et IA conversationnelle, avec des cas pratiques comme l'analyse d'avis Amazon et un système de questions-réponses basé sur RAG."),
     ("openclassrooms.png", "Mentore Data Science", "OpenClassrooms · 2022 – 2024",
      "Accompagnement de professionnels dans leurs projets de certification en Data Science et Machine Learning et dans leur reconversion vers l'IA."),
