@@ -354,10 +354,12 @@ strong { font-weight: 600; color: var(--ink); }
 /* Multiple badges, stacked side cards in talks */
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; justify-self: start; }
 .badges .badge-inline { margin-bottom: 0; }
-.talk-feature { margin-bottom: 20px; grid-template-columns: 1.15fr 1fr; }
-.talk-feature .feature-media { align-self: center; padding: 18px 0 18px 18px; }
-.talk-feature .feature-media img { aspect-ratio: 1170 / 864; height: auto; border-radius: 12px; }
-.talk-feature .feature-body { grid-template-columns: 1fr; align-content: center; }
-.talk-feature .feature-body > * { grid-column: 1 !important; grid-row: auto !important; }
-.talk-feature .feature-body h3 { font-size: clamp(24px, 2.3vw, 30px); }
-@media (max-width: 920px) { .talk-feature { grid-template-columns: 1fr; } .talk-feature .feature-media { padding: 0; } .talk-feature .feature-media img { border-radius: 0; } }
+.feature-side { grid-template-columns: 1.15fr 1fr; }
+.feature-side + .talks { margin-top: 20px; }
+.feature-side .feature-media { align-self: center; padding: 18px 0 18px 18px; }
+.feature-side .feature-media img { aspect-ratio: 16 / 9; height: auto; border-radius: 12px; object-position: 50% 40%; }
+.feature-side .feature-body { grid-template-columns: 1fr; align-content: center; }
+.feature-side .feature-body > * { grid-column: 1 !important; grid-row: auto !important; }
+.feature-side .feature-body h3 { font-size: clamp(24px, 2.3vw, 30px); }
+@media (max-width: 920px) { .feature-side { grid-template-columns: 1fr; } .feature-side .feature-media { padding: 0; } .feature-side .feature-media img { border-radius: 0; } }
+.feature-side img[src*="cinov-roundtable"] { object-position: 50% 18%; }

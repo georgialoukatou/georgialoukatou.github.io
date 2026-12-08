@@ -593,7 +593,7 @@ def render_home(lang):
     points = "".join(f"<li>{p}</li>" for p in c["points"])
     marquee = "".join(f'<span class="logo"><img src="/assets/{f}" alt="" width="28" height="28">{n}</span>' for f, n in MARQUEE)
 
-    podcast = f'''<article class="feature">
+    podcast = f'''<article class="feature feature-side">
           <a class="feature-media" href="{SPOTIFY}" {EXT}><img src="/assets/podcast.jpg" alt="{pc["alt"]}" width="1600" height="892" loading="lazy"></a>
           <div class="feature-body">
             <p class="kicker"><span class="new">{pc["kicker"]}</span></p>
@@ -603,7 +603,7 @@ def render_home(lang):
             <a class="btn" href="{SPOTIFY}" {EXT}>{pc["btn"]}</a>
           </div>
         </article>'''
-    talks = f'''<article class="feature talk-feature">
+    talks = f'''<article class="feature feature-side">
           <a class="feature-media" href="{CINOV_URL}" {EXT}><img src="/assets/cinov-roundtable.jpg" alt="{cv["alt"]}" width="1170" height="864" loading="lazy"></a>
           <div class="feature-body">
             <p class="kicker"><span class="new">{cv["kicker"]}</span></p>
