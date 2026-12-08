@@ -180,7 +180,7 @@ CONTENT = {
   "h": {"now": "Now", "prev": "Previously", "edu": "Education", "podcast": "Podcast", "talks": "Selected Talks &amp; Events",
         "teaching": "Selected Courses &amp; Mentoring", "pubs": "Selected Publications", "beyond": "Beyond Work"},
   "now": [
-    {"logo": "botiqueai.png", "role": "Co-Founder", "org": "BotiqueAI, Paris", "date": "2025 – Present", "shot": "botiqueai-site.jpg", "badge": "CII-certified",
+    {"logo": "botiqueai.png", "role": "Co-Founder", "org": "BotiqueAI, Paris", "date": "2025 – Present", "shot": "botiqueai-site.jpg", "badges": ["CII-certified", "France Num Activator"],
      "body": ["An AI consulting studio taking companies from AI strategy to production systems (agents, RAG, chatbots)."],
      "projects_label": "Key projects",
      "projects": [("Boti", "AI assistants for small businesses", "https://www.botiqueai.com/lp/ai-consultancy"),
@@ -213,6 +213,8 @@ CONTENT = {
   "malt": {"role": "Invited speaker", "org": "Malt × BotiqueAI · 2025",
            "body": "Enterprise AI enablement for freelancers and businesses: RAG architecture, agentic design, evaluation frameworks and human handoff.",
            "link": "Watch: AI Chatbot Strategy That Scales →", "alt": "Georgia Loukatou speaking in a Malt video"},
+  "cinov": ("Round Table Speaker", "Cinov Digital · 2026",
+            "Panelist on the round table <em>Transforming professions: impact on knowledge and intellectual property</em> at the Cinov Digital evening “AI: Let's Shape a Desirable Future”, Paris La Défense."),
   "legrain": ("Moderator &amp; Session Organizer", "Olivier Legrain Conference · 2018",
               "Organized and moderated the NLP and Chatbots round table with M. Baroni, F. Yvon, F. Béchet and others, plus an Industrial Challenges session."),
   "teaching": [
@@ -255,7 +257,7 @@ CONTENT = {
   "h": {"now": "Aujourd'hui", "prev": "Auparavant", "edu": "Formation", "podcast": "Podcast", "talks": "Conférences &amp; événements choisis",
         "teaching": "Cours &amp; mentorat choisis", "pubs": "Publications choisies", "beyond": "En dehors du travail"},
   "now": [
-    {"logo": "botiqueai.png", "role": "Cofondatrice", "org": "BotiqueAI, Paris", "date": "2025 – aujourd'hui", "shot": "botiqueai-site.jpg", "badge": "Agréée CII",
+    {"logo": "botiqueai.png", "role": "Cofondatrice", "org": "BotiqueAI, Paris", "date": "2025 – aujourd'hui", "shot": "botiqueai-site.jpg", "badges": ["Agréée CII", "Activateur France Num"],
      "body": ["Studio de conseil en IA qui accompagne les entreprises de la stratégie IA jusqu'aux systèmes en production (agents, RAG, chatbots)."],
      "projects_label": "Projets phares",
      "projects": [("Boti", "assistants IA pour les petites entreprises", "https://www.botiqueai.com/lp/ai-consultancy"),
@@ -288,6 +290,8 @@ CONTENT = {
   "malt": {"role": "Intervenante invitée", "org": "Malt × BotiqueAI · 2025",
            "body": "L'IA en entreprise pour les freelances et les entreprises : architecture RAG, conception agentique, cadres d'évaluation et passage de relais à l'humain.",
            "link": "Voir : AI Chatbot Strategy That Scales →", "alt": "Georgia Loukatou dans une vidéo Malt"},
+  "cinov": ("Intervenante, table ronde", "Cinov Digital · 2026",
+            "Intervenante à la table ronde <em>Transformation des métiers : impacts sur les savoirs et propriété intellectuelle</em>, lors de la soirée Cinov Digital « IA : Traçons un avenir désirable », Paris La Défense."),
   "legrain": ("Modératrice et organisatrice de sessions", "Conférence Olivier Legrain · 2018",
               "Organisation et modération de la table ronde TAL et chatbots avec M. Baroni, F. Yvon, F. Béchet et d'autres, ainsi que d'une session sur les défis industriels."),
   "teaching": [
@@ -539,7 +543,8 @@ def render_home(lang):
         links = "".join(icon_link(t, u) for t, u in r["links"])
         shot = (f'<a class="card-shot" href="https://www.botiqueai.com/" {EXT}><img src="/assets/{r["shot"]}" alt="botiqueai.com" width="1200" height="667" loading="lazy"></a>'
                 if r.get("shot") else "")
-        badge = f'<span class="badge-inline">{r["badge"]}</span>' if r.get("badge") else ""
+        badge = ('<div class="badges">' + "".join(f'<span class="badge-inline">{b}</span>' for b in r["badges"]) + '</div>'
+                 if r.get("badges") else "")
         now_cards += f'''
         <article class="card">
           {shot}
@@ -574,7 +579,7 @@ def render_home(lang):
         </article>''' for logo, role, org, desc in c["teaching"])
     pubs = "".join(f"<li><span>{p}</span></li>" for p in PUBLICATIONS)
     beyond = "".join(f"<p>{b}</p>" for b in c["beyond"])
-    pc, m, lg = c["podcast"], c["malt"], c["legrain"]
+    pc, m, lg, cv = c["podcast"], c["malt"], c["legrain"], c["cinov"]
     stats = "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in c["stats"])
     points = "".join(f"<li>{p}</li>" for p in c["points"])
     marquee = "".join(f'<span class="logo"><img src="/assets/{f}" alt="" width="28" height="28">{n}</span>' for f, n in MARQUEE)
@@ -598,10 +603,16 @@ def render_home(lang):
               <p class="links"><a href="https://www.youtube.com/watch?v=tpxlaazMlQc" {EXT}>{m["link"]}</a></p>
             </div>
           </article>
+          <div class="talks-side">
+          <article class="card compact">
+            <header class="card-head"><img src="/assets/cinov.png" alt="" width="36" height="36"><div><h4>{cv[0]}</h4><p class="org"><a href="https://www.cinov.fr/agenda/ia-tracons-un-avenir-desirable" {EXT}>{cv[1]}</a></p></div></header>
+            <p>{cv[2]}</p>
+          </article>
           <article class="card compact">
             <header class="card-head"><img src="/assets/legrain-conference.png" alt="" width="36" height="36"><div><h4>{lg[0]}</h4><p class="org"><a href="https://olivierlegrain.ens.psl.eu/" {EXT}>{lg[1]}</a></p></div></header>
             <p>{lg[2]}</p>
           </article>
+          </div>
         </div>'''
 
     main = f'''<header class="hero">
