@@ -214,7 +214,7 @@ CONTENT = {
            "body": "Enterprise AI enablement for freelancers and businesses: RAG architecture, agentic design, evaluation frameworks and human handoff.",
            "link": "Watch: AI Chatbot Strategy That Scales →", "alt": "Georgia Loukatou speaking in a Malt video"},
   "cinov": ("Round Table Speaker", "Cinov Digital · 2026",
-            "Panelist on the round table <em>Transforming professions: impact on knowledge and intellectual property</em> at the Cinov Digital evening “AI: Let's Shape a Desirable Future”, Paris La Défense."),
+            "Panelist on the round table <em>Transforming professions: impact on knowledge and intellectual property</em> at the Cinov Digital evening “AI: Let's Shape a Desirable Future” (Paris La Défense), moderated by IP and AI lawyer Casey Joly, with J. Mercier (Fédération Cinov), F. Tougeron (Sinecuris) and G. Vigneron (Mentat Partners)."),
   "legrain": ("Moderator &amp; Session Organizer", "Olivier Legrain Conference · 2018",
               "Organized and moderated the NLP and Chatbots round table with M. Baroni, F. Yvon, F. Béchet and others, plus an Industrial Challenges session."),
   "teaching": [
@@ -291,7 +291,7 @@ CONTENT = {
            "body": "L'IA en entreprise pour les freelances et les entreprises : architecture RAG, conception agentique, cadres d'évaluation et passage de relais à l'humain.",
            "link": "Voir : AI Chatbot Strategy That Scales →", "alt": "Georgia Loukatou dans une vidéo Malt"},
   "cinov": ("Intervenante, table ronde", "Cinov Digital · 2026",
-            "Intervenante à la table ronde <em>Transformation des métiers : impacts sur les savoirs et propriété intellectuelle</em>, lors de la soirée Cinov Digital « IA : Traçons un avenir désirable », Paris La Défense."),
+            "Intervenante à la table ronde <em>Transformation des métiers : impacts sur les savoirs et propriété intellectuelle</em>, lors de la soirée Cinov Digital « IA : Traçons un avenir désirable » (Paris La Défense), animée par Me Casey Joly, avec J. Mercier (Fédération Cinov), F. Tougeron (Sinecuris) et G. Vigneron (Mentat Partners)."),
   "legrain": ("Modératrice et organisatrice de sessions", "Conférence Olivier Legrain · 2018",
               "Organisation et modération de la table ronde TAL et chatbots avec M. Baroni, F. Yvon, F. Béchet et d'autres, ainsi que d'une session sur les défis industriels."),
   "teaching": [
