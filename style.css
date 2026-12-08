@@ -364,3 +364,5 @@ strong { font-weight: 600; color: var(--ink); }
 @media (max-width: 920px) { .feature-side { grid-template-columns: 1fr; } .feature-side .feature-media { padding: 0; } .feature-side .feature-media img { border-radius: 0; } }
 /* Tabs fill the full line on wide screens */
 @media (min-width: 921px) { .tabbar a { flex: 1 1 0; text-align: center; justify-content: center; } }
+/* Hero portrait sits closer to the text on wide screens */
+@media (min-width: 921px) { .hero-grid { grid-template-columns: auto auto; justify-content: start; column-gap: 96px; } }
