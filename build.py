@@ -8,6 +8,7 @@ ROOT = Path(__file__).parent
 SITE = "https://georgialoukatou.github.io"
 EMAIL = "georgial@botiqueai.com"
 CALENDLY = "https://calendly.com/hello-botiqueai/30min"
+CINOV_URL = "https://www.cinov.fr/agenda/ia-tracons-un-avenir-desirable"
 LINKEDIN = "https://www.linkedin.com/in/georgia-loukatou/"
 SCHOLAR = "https://scholar.google.com/citations?user=S5Yad6wAAAAJ&amp;hl=en"
 SPOTIFY = "https://open.spotify.com/episode/1CCXQMo2HDLczHjX9s8Fl1"
@@ -213,8 +214,12 @@ CONTENT = {
   "malt": {"role": "Invited speaker", "org": "Malt × BotiqueAI · 2025",
            "body": "Enterprise AI enablement for freelancers and businesses: RAG architecture, agentic design, evaluation frameworks and human handoff.",
            "link": "Watch: AI Chatbot Strategy That Scales →", "alt": "Georgia Loukatou speaking in a Malt video"},
-  "cinov": ("Round Table Speaker", "Cinov Digital · 2026",
-            "Panelist on the round table <em>Transforming professions: impact on knowledge and intellectual property</em> at the Cinov Digital evening “AI: Let's Shape a Desirable Future” (Paris La Défense), moderated by IP and AI lawyer Casey Joly, with J. Mercier (Fédération Cinov), F. Tougeron (Sinecuris) and G. Vigneron (Mentat Partners)."),
+  "cinov": {"kicker": "New · December 2026",
+            "title": "Transforming Professions: Impact on Knowledge &amp; Intellectual Property",
+            "show": "Panelist · Cinov Digital evening <em>“AI: Let's Shape a Desirable Future”</em>, Paris La Défense",
+            "body": "A round table on how AI is changing professions, and what that means for know-how and intellectual property. Moderated by IP and AI lawyer Casey Joly, with Julien Mercier (Fédération Cinov), Florent Tougeron (Sinecuris) and Guillaume Vigneron (Mentat Partners). I spoke as co-founder of BotiqueAI and agentic AI specialist.",
+            "btn": "Event page →",
+            "alt": "Georgia Loukatou speaking at the Cinov Digital round table with the other panelists"},
   "legrain": ("Moderator &amp; Session Organizer", "Olivier Legrain Conference · 2018",
               "Organized and moderated the NLP and Chatbots round table with M. Baroni, F. Yvon, F. Béchet and others, plus an Industrial Challenges session."),
   "teaching": [
@@ -290,8 +295,12 @@ CONTENT = {
   "malt": {"role": "Intervenante invitée", "org": "Malt × BotiqueAI · 2025",
            "body": "L'IA en entreprise pour les freelances et les entreprises : architecture RAG, conception agentique, cadres d'évaluation et passage de relais à l'humain.",
            "link": "Voir : AI Chatbot Strategy That Scales →", "alt": "Georgia Loukatou dans une vidéo Malt"},
-  "cinov": ("Intervenante, table ronde", "Cinov Digital · 2026",
-            "Intervenante à la table ronde <em>Transformation des métiers : impacts sur les savoirs et propriété intellectuelle</em>, lors de la soirée Cinov Digital « IA : Traçons un avenir désirable » (Paris La Défense), animée par Me Casey Joly, avec J. Mercier (Fédération Cinov), F. Tougeron (Sinecuris) et G. Vigneron (Mentat Partners)."),
+  "cinov": {"kicker": "Nouveau · décembre 2026",
+            "title": "Transformation des métiers : impacts sur les savoirs et propriété intellectuelle",
+            "show": "Intervenante · soirée Cinov Digital <em>« IA : Traçons un avenir désirable »</em>, Paris La Défense",
+            "body": "Une table ronde sur la façon dont l'IA transforme les métiers, et ce que cela implique pour les savoir-faire et la propriété intellectuelle. Animée par Me Casey Joly, avocate en propriété intellectuelle et IA, avec Julien Mercier (Fédération Cinov), Florent Tougeron (Sinecuris) et Guillaume Vigneron (Mentat Partners). J'y intervenais en tant que cofondatrice de BotiqueAI et spécialiste de l'IA agentique.",
+            "btn": "Page de l'événement →",
+            "alt": "Georgia Loukatou prenant la parole à la table ronde Cinov Digital avec les autres intervenants"},
   "legrain": ("Modératrice et organisatrice de sessions", "Conférence Olivier Legrain · 2018",
               "Organisation et modération de la table ronde TAL et chatbots avec M. Baroni, F. Yvon, F. Béchet et d'autres, ainsi que d'une session sur les défis industriels."),
   "teaching": [
@@ -594,7 +603,17 @@ def render_home(lang):
             <a class="btn" href="{SPOTIFY}" {EXT}>{pc["btn"]}</a>
           </div>
         </article>'''
-    talks = f'''<div class="talks">
+    talks = f'''<article class="feature talk-feature">
+          <a class="feature-media" href="{CINOV_URL}" {EXT}><img src="/assets/cinov-roundtable.jpg" alt="{cv["alt"]}" width="1024" height="576" loading="lazy"></a>
+          <div class="feature-body">
+            <p class="kicker"><span class="new">{cv["kicker"]}</span></p>
+            <h3>{cv["title"]}</h3>
+            <p class="show">{cv["show"]}</p>
+            <p>{cv["body"]}</p>
+            <a class="btn" href="{CINOV_URL}" {EXT}>{cv["btn"]}</a>
+          </div>
+        </article>
+        <div class="talks">
           <article class="talk">
             <a class="talk-media" href="https://www.youtube.com/watch?v=tpxlaazMlQc" {EXT}><img src="/assets/malt-talk.jpg" alt="{m["alt"]}" width="730" height="1300" loading="lazy"></a>
             <div>
@@ -603,16 +622,10 @@ def render_home(lang):
               <p class="links"><a href="https://www.youtube.com/watch?v=tpxlaazMlQc" {EXT}>{m["link"]}</a></p>
             </div>
           </article>
-          <div class="talks-side">
-          <article class="card compact">
-            <header class="card-head"><img src="/assets/cinov.png" alt="" width="36" height="36"><div><h4>{cv[0]}</h4><p class="org"><a href="https://www.cinov.fr/agenda/ia-tracons-un-avenir-desirable" {EXT}>{cv[1]}</a></p></div></header>
-            <p>{cv[2]}</p>
-          </article>
           <article class="card compact">
             <header class="card-head"><img src="/assets/legrain-conference.png" alt="" width="36" height="36"><div><h4>{lg[0]}</h4><p class="org"><a href="https://olivierlegrain.ens.psl.eu/" {EXT}>{lg[1]}</a></p></div></header>
             <p>{lg[2]}</p>
           </article>
-          </div>
         </div>'''
 
     main = f'''<header class="hero">

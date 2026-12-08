@@ -354,4 +354,4 @@ strong { font-weight: 600; color: var(--ink); }
 /* Multiple badges, stacked side cards in talks */
 .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; justify-self: start; }
 .badges .badge-inline { margin-bottom: 0; }
-.talks-side { display: grid; gap: 20px; }
+.talk-feature { margin-bottom: 20px; }
