@@ -604,7 +604,7 @@ def render_home(lang):
           </div>
         </article>'''
     talks = f'''<article class="feature feature-side">
-          <a class="feature-media" href="{CINOV_URL}" {EXT}><img src="/assets/cinov-roundtable.jpg" alt="{cv["alt"]}" width="1170" height="864" loading="lazy"></a>
+          <a class="feature-media" href="{CINOV_URL}" {EXT}><img src="/assets/cinov-roundtable.jpg" alt="{cv["alt"]}" width="1600" height="900" loading="lazy"></a>
           <div class="feature-body">
             <p class="kicker"><span class="new">{cv["kicker"]}</span></p>
             <h3>{cv["title"]}</h3>

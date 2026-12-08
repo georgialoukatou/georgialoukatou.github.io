@@ -362,4 +362,3 @@ strong { font-weight: 600; color: var(--ink); }
 .feature-side .feature-body > * { grid-column: 1 !important; grid-row: auto !important; }
 .feature-side .feature-body h3 { font-size: clamp(24px, 2.3vw, 30px); }
 @media (max-width: 920px) { .feature-side { grid-template-columns: 1fr; } .feature-side .feature-media { padding: 0; } .feature-side .feature-media img { border-radius: 0; } }
-.feature-side img[src*="cinov-roundtable"] { object-position: 50% 18%; }
